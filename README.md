@@ -7,6 +7,12 @@ It's a single userscript for Tampermonkey or Violentmonkey. No server, no accoun
 > **Status:** the source code isn't published here yet. This README describes version 2.3.1.
 
 <p align="center">
+  <img src="docs/media/pride-flag.gif" width="420" alt="Live preview of the Pride Flag effect: six rainbow stripes ripple above the caption LOVE IS LOVE">
+  &nbsp;
+  <img src="docs/media/cloud-nine.gif" width="420" alt="Live preview of the Cloud Nine effect: clouds drift past twinkling stars above the caption ON CLOUD NINE">
+</p>
+
+<p align="center">
   <img src="docs/screenshots/panel.png" width="344" alt="The ChatFX panel: a live preview of the Disco Ball effect above the effect gallery, filtered to Party effects">
   &nbsp;
   <img src="docs/screenshots/announce.png" width="344" alt="The Announce tab: the detected meeting, the announcement template, and a preview with the meeting link filled in">
@@ -17,6 +23,8 @@ It's a single userscript for Tampermonkey or Violentmonkey. No server, no accoun
 ## Features
 
 - **78 effects** in a gallery where every tile is a live preview playing *your* text. The previews use the same frames that get posted, not videos or GIFs.
+
+  <img src="docs/media/gallery.gif" width="438" alt="Gallery tiles animating live: Record Scratch, Graphic EQ, LED Sign, Countdown, Bass Countdown and Rainbow">
 - **Filter by category:** Party, Pride, Clouds & smoke, Motion, Colour, Type, Patterns and Christmas.
 - **Big live preview** of the selected effect, at your frame speed.
 - **Text styling:** 13 Unicode "fonts" (script, blackletter, double-struck, monospace, small caps…), capitalisation, and bold / italic / underline that can follow each effect's own style or be forced on or off.
@@ -60,6 +68,8 @@ Every screenshot below is the gallery itself: each tile is a live preview, shown
 ### Party (14)
 
 <img src="docs/screenshots/effects-party.png" width="480" alt="Gallery tiles for the Party effects">
+
+<img src="docs/media/led-sign.gif" width="420" alt="Live preview of the LED Sign effect: giant pixel letters scroll between two rows of chasing bulbs">
 
 | Effect | What it does |
 | --- | --- |
