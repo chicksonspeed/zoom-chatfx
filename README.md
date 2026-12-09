@@ -4,7 +4,13 @@ Animated chat messages for the Zoom Web App. Pick an effect from a live preview 
 
 It's a single userscript for Tampermonkey or Violentmonkey. No server, no account, no Zoom API key: it runs in your browser and only ever touches messages you send yourself.
 
-> **Status:** the source code isn't published here yet. This README describes version 2.3.0.
+> **Status:** the source code isn't published here yet. This README describes version 2.3.1.
+
+<p align="center">
+  <img src="docs/screenshots/panel.png" width="344" alt="The ChatFX panel: a live preview of the Disco Ball effect above the effect gallery, filtered to Party effects">
+  &nbsp;
+  <img src="docs/screenshots/announce.png" width="344" alt="The Announce tab: the detected meeting, the announcement template, and a preview with the meeting link filled in">
+</p>
 
 ---
 
@@ -20,6 +26,11 @@ It's a single userscript for Tampermonkey or Violentmonkey. No server, no accoun
 - **Announce tab:** posts a meeting-reset announcement with the meeting link and ID filled in, a set number of times at a set interval.
 - **Pop-out window**, a draggable panel, and a small launcher pill when the panel is hidden.
 - Every setting is remembered between sessions.
+
+<p align="center">
+  <img src="docs/screenshots/popout.png" width="500" alt="ChatFX popped out into its own window, with the gallery three tiles across">
+  <br><sub>Popped out into its own window, the gallery widens to three tiles across.</sub>
+</p>
 
 ## Install
 
@@ -44,7 +55,12 @@ The ChatFX panel appears on top of the meeting.
 
 ## Effects
 
+Every screenshot below is the gallery itself: each tile is a live preview, shown here mid-animation.
+
 ### Party (14)
+
+<img src="docs/screenshots/effects-party.png" width="480" alt="Gallery tiles for the Party effects">
+
 | Effect | What it does |
 | --- | --- |
 | Dance Floor | Flashing coloured tiles under every letter |
@@ -63,6 +79,9 @@ The ChatFX panel appears on top of the meeting.
 | Bass Countdown | Countdown into a big bass hit |
 
 ### Pride (9)
+
+<img src="docs/screenshots/effects-pride.png" width="480" alt="Gallery tiles for the Pride effects">
+
 | Effect | What it does |
 | --- | --- |
 | Rainbow | Every letter cycles hue |
@@ -76,6 +95,9 @@ The ChatFX panel appears on top of the meeting.
 | Kiss Relay | Two kisses meet in the middle |
 
 ### Clouds & smoke (9)
+
+<img src="docs/screenshots/effects-chill.png" width="480" alt="Gallery tiles for the Clouds & smoke effects">
+
 | Effect | What it does |
 | --- | --- |
 | Cloud Nine | Fluffy clouds drift past the stars |
@@ -89,6 +111,9 @@ The ChatFX panel appears on top of the meeting.
 | Drop & Splash | A drop splashes in per caption |
 
 ### Motion (7)
+
+<img src="docs/screenshots/effects-motion.png" width="480" alt="Gallery tiles for the Motion effects">
+
 | Effect | What it does |
 | --- | --- |
 | Slide | Zig-zags side to side |
@@ -100,6 +125,9 @@ The ChatFX panel appears on top of the meeting.
 | Rocket Launch | Lift-off, then your caption |
 
 ### Colour (5)
+
+<img src="docs/screenshots/effects-colour.png" width="480" alt="Gallery tiles for the Colour effects">
+
 | Effect | What it does |
 | --- | --- |
 | Pulse | The whole word shifts colour |
@@ -109,6 +137,9 @@ The ChatFX panel appears on top of the meeting.
 | Matrix | Digital rain reveals your word |
 
 ### Type (7)
+
+<img src="docs/screenshots/effects-type.png" width="480" alt="Gallery tiles for the Type effects">
+
 | Effect | What it does |
 | --- | --- |
 | Font Cycle | Steps through Unicode fonts |
@@ -121,6 +152,8 @@ The ChatFX panel appears on top of the meeting.
 
 ### Patterns (20)
 Repeating text patterns that scroll endlessly. The word patterns use the first two words you type.
+
+<img src="docs/screenshots/effects-pattern.png" width="480" alt="Gallery tiles for the 20 pattern effects">
 
 | Effect | What it does |
 | --- | --- |
@@ -146,6 +179,9 @@ Repeating text patterns that scroll endlessly. The word patterns use the first t
 | Two-Sided Steps | Words step left, then right |
 
 ### Christmas (7)
+
+<img src="docs/screenshots/effects-christmas.png" width="480" alt="Gallery tiles for the Christmas effects">
+
 | Effect | What it does |
 | --- | --- |
 | Christmas Lights | A string of blinking bulbs |
